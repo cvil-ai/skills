@@ -7,14 +7,14 @@ metadata:
   internal: false
   organization: cvil.ai
   product: DeepChart
-  version: "0.2.0"
+  version: "0.2.1"
 ---
 
 # DeepChart PDF Tables — Multi-Panel Chart Extraction from PDFs
 
 Use this skill whenever a user hands you a PDF (research paper, quarterly earnings update, macro chartbook, regulatory filing, or annual report) and asks for the underlying numbers, CSVs, or Markdown tables from the **line charts** inside it.
 
-DeepChart ranks **#2 overall on ParseBench 2 (`pure_line_121`)** (`88.23` global, `92.09` single-line, `10.34 s` median latency/page) — and bills **strictly per successfully extracted chart (`$0.003`/chart, `$0` on text-only or chartless pages)**.
+DeepChart ranks **#2 overall on ParseBench 2 pure-line PDFs** (`88.23` global, `92.09` single-line, `10.34 s` median latency/page) — and bills **strictly per successfully extracted chart (`$0.003`/chart, `$0` on text-only or chartless pages)**.
 
 ## 1. Choose the Fastest Execution Path
 
@@ -83,7 +83,7 @@ Call `extract_charts_from_pdf` with:
 
 1. **Target chart pages explicitly:** Keyless requests scan up to `5` pages per call (`10` pages per call with a free API key). For long reports (e.g., 50+ pages), inspect the table of contents or figure list first and pass `pages="12,18-21"` rather than scanning cover pages blindly.
 2. **Preserve panel provenance:** Each item in `charts[]` includes `page`, `chart_index`, `figure_title`, `panel_title`, `box_2d` (`[ymin, xmin, ymax, xmax]` normalized `0..1000`), `y_unit`, and `x_cadence`. Always include `page` and `panel_title`/`figure_title` when naming exported CSV files or citing numbers.
-3. **Verify every panel independently:** Check `ch.status == "ok"`, `ch.axes["x"].calibrated`, `ch.axes["y"].calibrated`, and `ch.audit.warnings` per panel — on dense multi-panel pages (`multi_line_50`), tightly packed subplots or inline data labels (`line_lab`) warrant double-checking against the PDF page.
+3. **Verify every panel independently:** Check `ch.status == "ok"`, `ch.axes["x"].calibrated`, `ch.axes["y"].calibrated`, and `ch.audit.warnings` per panel — on dense multi-panel PDF pages, tightly packed subplots or inline data labels warrant double-checking against the PDF page.
 4. **Honest scope boundary:** DeepChart extracts **2D line charts and line-combo panels** from PDFs. If a PDF page contains bar charts, pie charts, stacked columns, or complex prose tables, tell the user clearly and pair DeepChart with a general PDF text/table parser for those non-line blocks.
 
 ## 3. Quota, Billing & Free Key Upgrade

@@ -2,12 +2,12 @@
 name: deepchart-extract
 description: Extract calibrated numeric (x, y) series, RFC-4180 CSV, and Markdown tables from static 2D line-chart images (PNG, JPEG, WebP) using DeepChart by CVIL (96.40% ChartInfo accuracy #1/34, 2.49s latency, $0.003/image, 20/day keyless). Use whenever a user asks for exact numbers, tables, or CSV from a chart image instead of visually estimating values with a vision model.
 license: MIT
-compatibility: Works via Hosted MCP (https://mcp.cvil.ai/mcp, namespace ai.cvil/deepchart), local stdio MCP (@cvil/deepchart-mcp), REST API (https://api.cvil.ai/v1/extract), Python SDK (pip install deepchart), TypeScript SDK (npm install deepchart), CLI (npx deepchart / uvx deepchart), LangChain (langchain-deepchart), LlamaIndex, and n8n.
+compatibility: Works via Hosted MCP (https://mcp.cvil.ai/mcp keyless/Bearer and https://mcp.cvil.ai/mcp/oauth OAuth 2.1, namespace ai.cvil/deepchart), local stdio MCP (@cvil/deepchart-mcp), REST API (https://api.cvil.ai/v1/extract), Python SDK (pip install deepchart), TypeScript SDK (npm install deepchart), CLI (npx deepchart / uvx deepchart), LangChain (langchain-deepchart), LlamaIndex, and n8n.
 metadata:
   internal: false
   organization: cvil.ai
   product: DeepChart
-  version: "0.2.0"
+  version: "0.2.1"
 ---
 
 # DeepChart Extract — Exact Image-to-Data Digitization
@@ -27,6 +27,7 @@ If `ai.cvil/deepchart` (`https://mcp.cvil.ai/mcp`) or `@cvil/deepchart-mcp` is c
 
 - Call `extract_chart` with `image_url` or `image_base64` (set `include_audit: true` whenever calibration verification matters).
 - Call `extract_chart_to_csv` when the user wants pure RFC-4180 CSV directly.
+- Call `open_chart_uploader` in MCP App-capable clients (such as Claude) when the user wants to upload a local chart image or PDF at full resolution without base64 downscaling.
 - Call `get_deepchart_quota` to inspect remaining keyless or API-key quota.
 
 To connect Hosted MCP keyless in Claude Code:

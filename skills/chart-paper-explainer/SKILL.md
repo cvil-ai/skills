@@ -7,7 +7,7 @@ metadata:
   internal: false
   organization: cvil.ai
   product: DeepChart
-  version: "0.2.0"
+  version: "0.2.1"
 ---
 
 # Chart & Paper Explainer — Extract, Audit, Compute & Re-Plot
@@ -87,7 +87,7 @@ If the user provided a paper abstract, caption, post, or analyst summary alongsi
 
 1. Map each quantitative claim (e.g., crossover year, divergence in `°C`, breakout day, peak-to-trough drawdown, or inter-series spread) to the exact digitized coordinates from `verified_summary.json` / `verified_data.csv`.
 2. Label each claim explicitly as **Confirmed**, **Partially Accurate (show exact delta)**, or **Contradicted by Plotted Data (show exact extracted values)**.
-3. Note inherent digitization tolerance (`0.684%` mean penalized NMAE on `of190` across calibrated line plots). Avoid overclaiming 5 decimal places from a raster screenshot.
+3. Note inherent digitization tolerance (`0.684%` mean penalized NMAE on OpenChartBench-190 across calibrated line plots). Avoid overclaiming 5 decimal places from a raster screenshot.
 
 ---
 

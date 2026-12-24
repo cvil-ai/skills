@@ -1,6 +1,6 @@
 # `cvil-ai/skills` — Agent Skills for Exact Chart-to-Data Extraction
 
-Official agent skills maintained by **Cambridge Visual Intelligence Labs ([cvil.ai](https://cvil.ai))** for **DeepChart** — a specialized 2D line-chart extraction API delivering frontier-level accuracy (`96.40%` ChartInfo mean on `of190` `#1/34`, `#2` overall on ParseBench 2 `pure_line_121`) in **`2.49 s`** at **`$0.003` per extracted chart** (`$0` on failures or chartless pages).
+Official agent skills maintained by **Cambridge Visual Intelligence Labs ([cvil.ai](https://cvil.ai))** for **DeepChart** — a specialized 2D line-chart extraction API delivering frontier-level accuracy (`96.40%` ChartInfo mean on OpenChartBench-190 `#1/34`, `#2` overall on ParseBench 2 pure-line PDFs) in **`2.49 s`** at **`$0.003` per extracted chart** (`$0` on failures or chartless pages).
 
 Compatible with **`skills.sh`** (`npx skills add`) and AI coding agents including **Claude Code**, **Cursor**, **OpenAI Codex**, **Windsurf**, and **GitHub Copilot**.
 
@@ -62,7 +62,7 @@ Every skill works immediately out of the box with **no API key**:
 
 ### Optional Hosted MCP Connection
 
-Pair these skills with the hosted Streamable HTTP MCP server (`ai.cvil/deepchart`):
+Pair these skills with the hosted Streamable HTTP MCP server (`ai.cvil/deepchart` — keyless/Bearer at `https://mcp.cvil.ai/mcp`, or OAuth 2.1 + interactive uploader widget at `https://mcp.cvil.ai/mcp/oauth` for Claude/ChatGPT):
 
 ```bash
 claude mcp add --transport http deepchart https://mcp.cvil.ai/mcp
@@ -80,10 +80,10 @@ npx -y @cvil/deepchart-mcp
 
 | Benchmark | DeepChart Result | Latency | List Price |
 |---|---:|---:|---:|
-| **Scientific Styles `of190`** (CC BY 4.0, `#1/34` VLMs+DeepChart & `#1/5` live doc parsers; 38 distinct systems total) | **96.40%** ChartInfo (`99.28%` median, `94.68%` F1@5, `0.684%` NMAE) | **2.49 s** | **$0.003 / img** |
-| **Scientific Styles `official_2000`** (`2,000` charts, `0` failures) | **95.12%** ChartInfo | **2.49 s** | **$0.003 / img** |
-| **Health & Finance `blind100`** | **94.07%** HF-Sim (`96.35%` Health, `91.78%` Finance) | **2.96 s** | **$0.003 / img** |
-| **ParseBench 2 `pure_line_121`** (`121` blind PDFs, upstream `chart_next.py`) | **#2 overall (`88.23`)**, `92.09` single-line | **10.34 s/pg med** | **$0.003 / chart** |
+| **OpenChartBench-190** (CC BY 4.0, `#1/34` VLMs+DeepChart & `#1/5` live doc parsers; 38 distinct systems total) | **96.40%** ChartInfo (`99.28%` median, `94.68%` F1@5, `0.684%` NMAE) | **2.49 s** | **$0.003 / img** |
+| **OpenChartBench-2000** (`2,000` scientific charts, `0` failures) | **95.12%** ChartInfo | **2.49 s** | **$0.003 / img** |
+| **Health & Finance (blind 100)** | **94.07%** HF-Sim (`96.35%` Health, `91.78%` Finance) | **2.96 s** | **$0.003 / img** |
+| **ParseBench 2 (121 pure-line PDFs)** (upstream `chart_next.py`) | **#2 overall (`88.23`)**, `92.09` single-line | **10.34 s/pg med** | **$0.003 / chart** |
 
 Reproduce every number locally in 1 command: [github.com/cvil-ai/chart-eval-harness](https://github.com/cvil-ai/chart-eval-harness) · Explore all 38 systems or test 20 of your own charts free at [openchartbench.org](https://openchartbench.org).
 
