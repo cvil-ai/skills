@@ -1,8 +1,8 @@
 ---
 name: chart-paper-explainer
-description: End-to-end workflow to audit and explain any scientific figure or financial/macro chart from an image or PDF paper: extract calibrated (x, y) data via keyless DeepChart API/MCP, verify axis calibration and units, compute exact deltas/spreads/crossovers/drawdowns in Python, fact-check prose claims, and generate a clean publication-grade re-plot.
+description: "End-to-end workflow to audit and explain any scientific figure or financial/macro chart from an image or PDF paper: extract calibrated (x, y) data via keyless DeepChart API/MCP, verify axis calibration and units, compute exact deltas/spreads/crossovers/drawdowns in Python, fact-check prose claims, and generate a clean publication-grade re-plot."
 license: MIT
-compatibility: Works with Claude Code, Cursor, Codex, and any agent with bash/Python or Hosted MCP (https://mcp.cvil.ai/mcp). Uses DeepChart keyless tier (20 charts/day, no API key required) or DEEPCHART_API_KEY (100 free charts/month, valid email required).
+compatibility: "Works with Claude Code, Cursor, Codex, and any agent with bash/Python or Hosted MCP (https://mcp.cvil.ai/mcp). Uses DeepChart keyless tier (20 charts/day, no API key required) or DEEPCHART_API_KEY (100 free charts/month, valid email required)."
 metadata:
   internal: false
   organization: cvil.ai

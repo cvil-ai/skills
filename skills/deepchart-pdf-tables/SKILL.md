@@ -1,8 +1,8 @@
 ---
 name: deepchart-pdf-tables
-description: Detect and extract calibrated numeric tables, CSV, Markdown, and optional HTML tables from all 2D line charts across PDF reports using DeepChart's ParseBench 2 #2 pipeline (88.23 global, 92.09 single-line, $0.003 per extracted chart, $0 on chartless pages, keyless up to 5 pages). Use when extracting chart data from earnings reports, research papers, or institutional PDFs.
+description: "Detect and extract calibrated numeric tables, CSV, Markdown, and optional HTML tables from all 2D line charts across PDF reports using DeepChart's ParseBench 2 #2 pipeline (88.23 global, 92.09 single-line, $0.003 per extracted chart, $0 on chartless pages, keyless up to 5 pages). Use when extracting chart data from earnings reports, research papers, or institutional PDFs."
 license: MIT
-compatibility: Works via Hosted MCP (https://mcp.cvil.ai/mcp, tool extract_charts_from_pdf), REST API (POST https://api.cvil.ai/v1/extract/pdf and POST https://api.cvil.ai/v1/tools/pdf-chart-extractor), Python SDK (pip install deepchart), TypeScript SDK (npm install deepchart), LangChain (DeepChartLoader / DeepChartPdfTool), and LlamaIndex (DeepChartReader).
+compatibility: "Works via Hosted MCP (https://mcp.cvil.ai/mcp, tool extract_charts_from_pdf), REST API (POST https://api.cvil.ai/v1/extract/pdf and POST https://api.cvil.ai/v1/tools/pdf-chart-extractor), Python SDK (pip install deepchart), TypeScript SDK (npm install deepchart), LangChain (DeepChartLoader / DeepChartPdfTool), and LlamaIndex (DeepChartReader)."
 metadata:
   internal: false
   organization: cvil.ai

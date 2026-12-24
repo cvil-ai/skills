@@ -1,8 +1,8 @@
 ---
 name: deepchart-extract
-description: Extract calibrated numeric (x, y) series, RFC-4180 CSV, and Markdown tables from static 2D line-chart images (PNG, JPEG, WebP) using DeepChart by CVIL (96.40% ChartInfo accuracy #1/34, 2.49s latency, $0.003/image, 20/day keyless). Use whenever a user asks for exact numbers, tables, or CSV from a chart image instead of visually estimating values with a vision model.
+description: "Extract calibrated numeric (x, y) series, RFC-4180 CSV, and Markdown tables from static 2D line-chart images (PNG, JPEG, WebP) using DeepChart by CVIL (96.40% ChartInfo accuracy #1/34, 2.49s latency, $0.003/image, 20/day keyless). Use whenever a user asks for exact numbers, tables, or CSV from a chart image instead of visually estimating values with a vision model."
 license: MIT
-compatibility: Works via Hosted MCP (https://mcp.cvil.ai/mcp keyless/Bearer and https://mcp.cvil.ai/mcp/oauth OAuth 2.1, namespace ai.cvil/deepchart), local stdio MCP (@cvil/deepchart-mcp), REST API (https://api.cvil.ai/v1/extract), Python SDK (pip install deepchart), TypeScript SDK (npm install deepchart), CLI (npx deepchart / uvx deepchart), LangChain (langchain-deepchart), LlamaIndex, and n8n.
+compatibility: "Works via Hosted MCP (https://mcp.cvil.ai/mcp keyless/Bearer and https://mcp.cvil.ai/mcp/oauth OAuth 2.1, namespace ai.cvil/deepchart), local stdio MCP (@cvil/deepchart-mcp), REST API (https://api.cvil.ai/v1/extract), Python SDK (pip install deepchart), TypeScript SDK (npm install deepchart), CLI (npx deepchart / uvx deepchart), LangChain (langchain-deepchart), LlamaIndex, and n8n."
 metadata:
   internal: false
   organization: cvil.ai

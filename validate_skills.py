@@ -98,6 +98,11 @@ def parse_frontmatter(text: str) -> tuple[dict[str, object], str]:
             data[k] = nested
             current_map = nested
         else:
+            if not (v.startswith('"') and v.endswith('"')) and not (v.startswith("'") and v.endswith("'")):
+                if ": " in v or " #" in v:
+                    raise ValueError(
+                        f"Unquoted YAML value for {k!r} contains ': ' or ' #' which breaks strict YAML parsers; wrap in quotes."
+                    )
             data[k] = v.strip('"').strip("'")
     return data, body
 
