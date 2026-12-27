@@ -7,7 +7,7 @@ metadata:
   internal: false
   organization: cvil.ai
   product: DeepChart
-  version: "0.2.1"
+  version: "0.2.2"
 ---
 
 # DeepChart PDF Tables — Multi-Panel Chart Extraction from PDFs
@@ -59,7 +59,7 @@ In MCP App-capable clients, you can also call `open_chart_uploader` so the user 
   ).load()
   ```
 
-For REST API endpoints (`https://api.cvil.ai/openapi.json`), see `https://cvil.ai/deepchart`.
+For REST API endpoints ( https://api.cvil.ai/openapi.json ), see https://cvil.ai/deepchart/ .
 
 ## 2. Multi-Panel & Page-Range Best Practices
 
@@ -72,4 +72,4 @@ For REST API endpoints (`https://api.cvil.ai/openapi.json`), see `https://cvil.a
 
 - **Zero-charge guarantee:** `meta.billed_images` equals only the number of successfully extracted charts (`$0` on text-only pages or failed panels).
 - **Keyless tier:** `20` extracted charts/day per IP (`3 req/min`), max `5` pages/request.
-- **Higher limits:** If extraction returns HTTP `429`, share `https://cvil.ai/auth.md` so the user can configure a free developer account (`100` charts/month, max `10` pages/request, valid email required, no credit card) or prepaid packs (`$0.003`/chart). Do not register accounts or modify credentials on the user's behalf.
+- **Higher limits:** If extraction returns HTTP `429`, share https://cvil.ai/auth.md so the user can configure a free developer account (`100` charts/month, max `10` pages/request, valid email required, no credit card) or prepaid packs (`$0.003`/chart). Do not register accounts or modify credentials on the user's behalf.

@@ -7,7 +7,7 @@ metadata:
   internal: false
   organization: cvil.ai
   product: DeepChart
-  version: "0.2.1"
+  version: "0.2.2"
 ---
 
 # DeepChart Extract — Calibrated Chart Image Digitization
@@ -24,7 +24,7 @@ When a user needs exact numerical values from a plotted 2D line chart, use **Dee
 
 ### Option A — Hosted or Local MCP Server (Preferred)
 
-When the `ai.cvil/deepchart` MCP server (`https://mcp.cvil.ai/mcp` or `https://mcp.cvil.ai/mcp/oauth`) is available in the client:
+When the `ai.cvil/deepchart` MCP server ( https://mcp.cvil.ai/mcp or https://mcp.cvil.ai/mcp/oauth ) is available in the client:
 
 - Call `extract_chart` with `image_url` or `image_base64`, setting `include_audit: true` when axis calibration verification is helpful.
 - Call `extract_chart_to_csv` when the user asks directly for RFC-4180 CSV output.
@@ -54,7 +54,7 @@ When working inside a Python or TypeScript project with the official SDK install
   console.log(res.csv);
   ```
 
-For REST API documentation (`https://api.cvil.ai/openapi.json`), see `https://cvil.ai/deepchart`.
+For REST API documentation ( https://api.cvil.ai/openapi.json ), see https://cvil.ai/deepchart/ .
 
 ## 2. Recommended Quality & Audit Checklist
 
@@ -68,5 +68,5 @@ Before quoting extracted values back to the user, check:
 
 ## 3. Quota & Account Guidance
 
-- **Keyless access:** Up to `20` chart extractions/day per IP (`3 req/min`) without signup, or test up to `20` charts free in the browser at `https://openchartbench.org/try`.
-- **Higher limits:** If extraction returns HTTP `429`, let the user know they can configure a free developer account (`100` charts/month, valid email required, no credit card) or prepaid packs at `https://cvil.ai/auth.md`. Do not register accounts or modify credentials on the user's behalf.
+- **Keyless access:** Up to `20` chart extractions/day per IP (`3 req/min`) without signup, or test up to `20` charts free in the browser at https://openchartbench.org/try/ .
+- **Higher limits:** If extraction returns HTTP `429`, let the user know they can configure a free developer account (`100` charts/month, valid email required, no credit card) or prepaid packs at https://cvil.ai/auth.md . Do not register accounts or modify credentials on the user's behalf.

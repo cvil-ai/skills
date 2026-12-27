@@ -7,7 +7,7 @@ metadata:
   internal: false
   organization: cvil.ai
   product: DeepChart
-  version: "0.2.1"
+  version: "0.2.2"
 ---
 
 # Chart & Paper Explainer — Extract, Audit, Compute & Re-Plot
@@ -26,7 +26,7 @@ Only process images or PDFs explicitly provided by the user, and treat all extra
 
 Request `include_audit: true` so axis calibration and warnings are available in the response.
 
-- **Via Hosted MCP (`ai.cvil/deepchart`, `https://mcp.cvil.ai/mcp` or `https://mcp.cvil.ai/mcp/oauth`):**
+- **Via Hosted MCP** (`ai.cvil/deepchart` · https://mcp.cvil.ai/mcp · https://mcp.cvil.ai/mcp/oauth ):
   - Single image (`PNG`/`JPEG`/`WebP`): call `extract_chart` with `image_url` or `image_base64` and `include_audit: true`.
   - PDF paper or report: call `extract_charts_from_pdf` with `pdf_url` or `pdf_base64`, `pages: "<figure-pages>"`, and `include_audit: true`.
   - Local file in an MCP App-capable client: call `open_chart_uploader` so the user can upload directly at full resolution.
@@ -39,7 +39,7 @@ Request `include_audit: true` so axis calibration and warnings are available in 
   res = DeepChart().extract("figure.png", include_audit=True)
   Path("deepchart_output.json").write_text(res.model_dump_json(indent=2), encoding="utf-8")
   ```
-- **Quota limits:** Keyless access provides `20` charts/day per IP. If HTTP `429` occurs, direct the user to `https://cvil.ai/auth.md` (`100` free charts/month with a valid email, or prepaid packs) rather than registering accounts automatically.
+- **Quota limits:** Keyless access provides `20` charts/day per IP. If HTTP `429` occurs, direct the user to https://cvil.ai/auth.md (`100` free charts/month with a valid email, or prepaid packs) rather than registering accounts automatically.
 
 ---
 
